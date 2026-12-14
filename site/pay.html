@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1518">
+<meta name="description" content="MARCOSA PAY: открытое знакомство с проектом цифровых услуг для бизнеса. Исследование потребностей, без платежей.">
+<meta name="marcosa-release-scope" content="public-information-only; production-no-go">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>MARCOSA PAY — цифровые услуги для бизнеса</title>
+<style>
+:root{color-scheme:dark;--base:#0b1417;--panel:#132225;--ink:#f2f5ef;--muted:#b9c9c4;--accent:#b4d5ba;--line:#354a45}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--base);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+header,main,footer{max-width:1280px;margin:auto;padding-inline:clamp(20px,5vw,72px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-block:22px;border-bottom:1px solid var(--line)}
+.brand{font-size:21px;font-weight:650;letter-spacing:.13em;text-decoration:none}
+.brand span{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:20px}
+nav a{font-size:15px;text-decoration:none;color:var(--muted)}
+.hero{position:relative;padding:clamp(54px,9vw,116px) 0 52px}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b1417 0%,#0b1417ed 45%,#0b1417b8 100%),url("./visual-control-director.webp") center right/cover no-repeat}
+.hero{isolation:isolate}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 20px}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(39px,6.6vw,88px);line-height:1.04;letter-spacing:-.055em;font-weight:620;max-width:870px;margin-bottom:28px}
+h2{font-size:clamp(28px,4vw,47px);line-height:1.15;letter-spacing:-.035em;font-weight:620}
+h3{font-size:24px;line-height:1.24;font-weight:620;letter-spacing:-.02em}
+.lead{max-width:680px;color:var(--muted);font-size:clamp(18px,2.1vw,22px)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 18px}
+.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:13px 22px;border-radius:6px;text-decoration:none;font-weight:650;text-align:center}
+.primary{color:#10221a;background:var(--accent)}
+.secondary{border:1px solid var(--line);background:#142126}
+.note{max-width:760px;font-size:15px;color:var(--muted)}
+.band{border-block:1px solid var(--line);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:22px 0}
+.band strong{display:block;font-size:21px;line-height:1.2;font-weight:620}
+.band span{display:block;color:var(--muted);font-size:15px;margin-top:8px}
+.section{padding:64px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.service{padding:clamp(22px,3vw,34px);border:1px solid var(--line);border-radius:8px;background:var(--panel);min-width:0}
+.service .num{font-size:15px;color:var(--accent);font-weight:650}
+.service h3{margin:30px 0 12px}
+.service p{color:var(--muted);margin:0}
+.steps{padding-left:24px;max-width:780px}
+.steps li{padding-left:9px;margin:16px 0}
+.steps strong{display:block}
+.steps span{color:var(--muted)}
+.invite{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:clamp(24px,5vw,56px);margin-top:30px}
+.invite p{max-width:800px}
+.example{padding:16px 20px;border-left:3px solid var(--accent);background:#101b1e;color:var(--ink)}
+details{padding:20px 0;border-top:1px solid var(--line)}
+summary{cursor:pointer;font-size:19px;font-weight:620}
+details p{color:var(--muted);margin:14px 0 0;max-width:760px}
+footer{padding-block:26px 40px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:640px){header{gap:12px}nav{gap:16px}.hero{padding-top:48px}.grid,.band{grid-template-columns:1fr}.band>div+div{border-top:1px solid var(--line);padding-top:16px}.actions>a{width:100%}.section{padding:44px 0}h1{overflow-wrap:break-word}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="./index.html" aria-label="MARCOSA — главная">MARCOSA <span>PAY</span></a>
+<nav aria-label="Навигация"><a href="#services">Направления</a><a href="#participate">Участие</a><a href="./ecosystem.html">Экосистема</a></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="title">
+<p class="kicker">Открытое знакомство с проектом</p>
+<h1 id="title">Цифровые услуги.<br>С понятным результатом.</h1>
+<p class="lead">Создаём единый путь для бизнеса: обсудить задачу, согласовать работу, оценить результат. На первом этапе исследуем потребности предпринимателей.</p>
+<div class="actions"><a class="primary" href="https://github.com/osmanosmanov6880-bot/marcosa-fusion/issues/170">Обсудить свою задачу</a><a class="secondary" href="#services">Посмотреть направления</a></div>
+<p class="note">Сейчас открыто обсуждение, а не оформление заказов. Приём денег и доступ к финансовой системе не запущены.</p>
+</section>
+<div class="band" aria-label="Условия первого этапа">
+<div><strong>4 направления</strong><span>Изучаем реальные задачи бизнеса</span></div>
+<div><strong>До 10 участников</strong><span>План первой добровольной группы</span></div>
+<div><strong>Без оплаты</strong><span>Обсуждение не создаёт обязательств</span></div>
+</div>
+<section class="section" id="services" aria-labelledby="services-title">
+<p class="kicker">Для бизнеса</p><h2 id="services-title">Что хотим решать</h2>
+<div class="grid">
+<article class="service"><span class="num">01</span><h3>Сайты и витрины</h3><p>Представить предприятие, услуги, ассортимент и понятный путь обращения.</p></article>
+<article class="service"><span class="num">02</span><h3>Рекламное видео</h3><p>Рассказать о продукте, сезонном предложении или преимуществах бизнеса.</p></article>
+<article class="service"><span class="num">03</span><h3>Цифровые аватары</h3><p>Изучить сценарии презентации и обучающих роликов с согласованным образом.</p></article>
+<article class="service"><span class="num">04</span><h3>Боты и автоматизация</h3><p>Сократить повторяющиеся вопросы и упростить путь клиента к обращению.</p></article>
+</div>
+<p class="note" style="margin-top:20px">Направления для исследования, а не обещание готовой поставки. Стоимость, сроки и объём определим после проверки возможностей и затрат.</p>
+</section>
+<section class="section" aria-labelledby="process-title">
+<p class="kicker">Первый этап</p><h2 id="process-title">От задачи к проверяемому результату</h2>
+<ol class="steps">
+<li><strong>Понять потребность.</strong><span>Обсудить задачу без закрытых данных и документов.</span></li>
+<li><strong>Согласовать условия.</strong><span>Будущая бета начнётся только после утверждения доступа, объёма и правил участия.</span></li>
+<li><strong>Оценить результат.</strong><span>Планируем измерять качество, затраты и обратную связь до открытия коммерческих функций.</span></li>
+</ol>
+</section>
+<section class="section" id="participate" aria-labelledby="participate-title">
+<div class="invite">
+<p class="kicker">Первая группа</p><h2 id="participate-title">Расскажите о своей задаче</h2>
+<p>Напишите тип бизнеса и одну задачу в открытом обсуждении MARCOSA PAY. Например:</p>
+<p class="example">«Кофейня — нужен ролик о сезонном меню».</p>
+<p>Комментарии в GitHub публичны. Не указывайте контакты, адреса, реквизиты, пароли, данные сотрудников или клиентов. Для комментария потребуется аккаунт GitHub.</p>
+<a class="primary" href="https://github.com/osmanosmanov6880-bot/marcosa-fusion/issues/170">Перейти к открытому обсуждению</a>
+<p class="note" style="margin:18px 0 0">Комментарий не является заявкой на покупку, резервированием места или согласием на финансовую операцию.</p>
+</div>
+</section>
+<section class="section" aria-labelledby="faq-title"><h2 id="faq-title">Вопросы</h2>
+<details><summary>Можно уже оплатить услугу?</summary><p>Нет. Платёжная инфраструктура и реальные продажи ещё не открыты.</p></details>
+<details><summary>Какова цена и срок?</summary><p>Пока они не утверждены. Условия зависят от фактических затрат, возможностей и согласованной задачи.</p></details>
+<details><summary>Гарантировано ли место в первой группе?</summary><p>Нет. Это добровольное обсуждение потребностей. Условия участия будут определены отдельно.</p></details>
+</section>
+</main>
+<footer><span>MARCOSA PAY · Информационная страница</span><a href="https://github.com/osmanosmanov6880-bot/marcosa-fusion/issues/170">Открытое обсуждение</a></footer>
+</body>
+</html>
