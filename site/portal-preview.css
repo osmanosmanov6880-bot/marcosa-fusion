@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+  --night: #080b11;
+  --ink: #e8e4de;
+  --line: rgba(215, 210, 201, .16);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { min-width: 320px; min-height: 100%; margin: 0; background: var(--night); }
+body { min-height: 100svh; color: var(--ink); }
+button, a { font: inherit; }
+.portal-shell { min-height: 100svh; display: grid; place-items: center; padding: 0; overflow: hidden; }
+.portal-scene-section { position: relative; width: min(100vw, 177.66svh); margin: 0 auto; }
+.portal-scene { position: relative; isolation: isolate; aspect-ratio: 1400 / 788; overflow: hidden; background: #080b11; }
+.portal-scene-image { display: block; width: 100%; height: 100%; object-fit: cover; }
+.portal-hotspot { position: absolute; z-index: 2; top: 17%; height: 58%; display: block; border: 1px solid transparent; border-radius: 3px; background: transparent; padding: 0; color: transparent; cursor: pointer; text-decoration: none; transition: background .2s ease, border-color .2s ease; }
+.portal-hotspot-network { left: 2.4%; width: 21%; }
+.portal-hotspot-crypto { left: 25.6%; width: 15.5%; }
+.portal-hotspot-protocol { left: 61.5%; width: 15.8%; }
+.portal-hotspot-pay { right: 2.4%; width: 20%; }
+.portal-hotspot:hover, .portal-hotspot:focus-visible { outline: none; border-color: rgba(230,223,212,.52); background: rgba(15,20,29,.12); box-shadow: inset 0 0 34px rgba(225,219,207,.08); }
+.portal-hotspot-label { position: absolute; left: 50%; bottom: 10px; transform: translate(-50%, 8px); display: inline-flex; flex-direction: column; align-items: center; gap: 7px; color: #e9e4dc; white-space: nowrap; font-size: clamp(10px, 1.1vw, 14px); font-weight: 650; letter-spacing: .12em; opacity: 0; text-shadow: 0 2px 8px #000; transition: opacity .2s ease, transform .2s ease; }
+.portal-hotspot-label i { color: #b7b2ac; font-size: 8px; font-style: normal; letter-spacing: .18em; }
+.portal-hotspot:hover .portal-hotspot-label, .portal-hotspot:focus-visible .portal-hotspot-label { opacity: 1; transform: translate(-50%, 0); }
+.portal-mobile-nav { display: none; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.portal-dialog { width: min(460px, calc(100% - 32px)); padding: 35px; border: 1px solid rgba(211,204,194,.28); border-radius: 4px; color: var(--ink); background: #0c111a; box-shadow: 0 25px 100px rgba(0,0,0,.62); }
+.portal-dialog::backdrop { background: rgba(2,4,8,.78); backdrop-filter: blur(7px); }
+.portal-dialog h2 { margin: 0; font: 400 34px/1.05 Georgia, serif; }
+.portal-dialog > p:not(.portal-kicker) { color: #b6b9bf; line-height: 1.6; }
+.portal-dialog .portal-dialog-note { padding-top: 16px; border-top: 1px solid var(--line); color: #858b96 !important; font-size: 12px; }
+.portal-dialog-close { float: right; border: 0; background: none; color: #9fa4ac; font-size: 28px; cursor: pointer; }
+.portal-dialog-action { margin-top: 8px; padding: 12px 17px; border: 1px solid rgba(211,204,194,.36); border-radius: 2px; color: var(--ink); background: transparent; cursor: pointer; font-size: 9px; letter-spacing: .15em; }
+.portal-dialog-action:hover { background: rgba(211,204,194,.08); }
+@media (max-width: 700px) {
+  .portal-shell { display: block; min-height: 100svh; padding-top: max(0px, calc((100svh - 340px) / 2)); }
+  .portal-scene-section { width: 100vw; }
+  .portal-hotspot { top: 18%; height: 60%; }
+  .portal-hotspot-label { display: none; }
+  .portal-mobile-nav { display: grid; grid-template-columns: 1fr 1fr; margin: 11px 14px 0; border-top: 1px solid var(--line); }
+  .portal-mobile-nav a, .portal-mobile-nav button { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 9px; border: 0; border-bottom: 1px solid var(--line); color: #d2d1d0; background: transparent; text-align: left; text-decoration: none; font-size: 11px; }
+  .portal-mobile-nav span { color: #888d97; font-size: 8px; }
+  .portal-mobile-nav b { margin-left: auto; color: #aaa296; font-weight: 400; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }

@@ -19,7 +19,7 @@ from urllib.parse import unquote, urlsplit
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/"site"
 PAGES=("index.html","social.html","stories.html","creator.html","source-hub.html",
-       "cinema-pilot.html","film-network.html","film-internet-v-humanity.html")
+       "cinema-pilot.html","film-network.html","film-internet-v-humanity.html","portal-preview.html")
 LIMIT=200_000
 STATIC_ASSETS={*(
     "visual-station.webp","visual-city.webp","visual-cascade.webp","visual-hero.webp",
