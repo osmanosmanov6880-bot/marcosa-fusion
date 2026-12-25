@@ -119,7 +119,7 @@ class PublicPreviewTests(unittest.TestCase):
         dist = ROOT / "dist"
         files = {p.name for p in dist.iterdir() if p.is_file()}
         self.assertEqual(files, {
-            "index.html", "ecosystem.html", "ecosystem.css", "ecosystem.js", "ecosystem-manifest.json", "network.css", "network.js",
+            "index.html", "portal-preview.html", "portal-preview.css", "portal-preview.js", "portal-corridor.webp", "ecosystem.html", "ecosystem.css", "ecosystem.js", "ecosystem-manifest.json", "network.css", "network.js",
             "immersive.css", "immersive.js",
             "stories.html", "stories.css", "stories.js",
             "creator.html", "creator.css", "creator.js", "creator-vault.js", "creator-backup.js", "creator-crypto.js", "creator-standalone.js", "creator-playtest.js", "film-network.html", "film-network.css", "film-network.js", "film-continuity.js", "source-hub.html", "source-hub.css", "source-hub.js", "cinema-pilot.html", "cinema-pilot.css", "cinema-pilot.js", "film-internet-v-humanity.html", "film-protocol-zero.html", "film-adverse-judge.html", "film-signal-worlds.html", "film-opspilot.html", "film-intentgraph.html",
