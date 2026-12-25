@@ -43,7 +43,7 @@ jobs:
           from pathlib import Path
           r=json.loads(Path('marcosa-r111-navigation.json').read_text())
           if (r.get('format')!='MARCOSA-R111-NAVIGATION-VALIDATOR' or
-              r.get('editablePagesAudited')!=8 or r.get('errorsCount')!=0 or
+              r.get('editablePagesAudited')!=9 or r.get('errorsCount')!=0 or
               r.get('productionRootInspected') is not False):
               raise SystemExit('First-party route QA found missing/unsafe URLs')
           lines=['### R111: first-party editable navigation asset audit',

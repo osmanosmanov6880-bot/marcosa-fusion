@@ -18,7 +18,7 @@ from r25_grade_cinematic_assets import place as place_director_grade
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "site"
 OUTPUT = ROOT / "dist"
-PUBLIC_FILES = ("index.html", "ecosystem.html", "ecosystem.css", "ecosystem.js", "ecosystem-manifest.json", "network.css", "network.js", "immersive.css", "immersive.js", "stories.html", "stories.css", "stories.js", "creator.html", "creator.css", "creator.js", "creator-vault.js", "creator-backup.js", "creator-crypto.js", "creator-standalone.js", "creator-playtest.js", "film-network.html", "film-network.css", "film-network.js", "film-continuity.js", "source-hub.html", "source-hub.css", "source-hub.js", "cinema-pilot.html", "cinema-pilot.css", "cinema-pilot.js", "film-internet-v-humanity.html", "film-protocol-zero.html", "film-adverse-judge.html", "film-signal-worlds.html", "film-opspilot.html", "film-intentgraph.html", "social.html", "social-core.css", "social-core.js", "marcosa-brand.css", "marcosa-brand.js", "marcosa-mark.svg", "marcosa-cinematic.css", "marcosa-gateway.js", "marcosa-quiet.css", "marcosa-quiet.js", "marcosa-nocturne.css", "marcosa-director.css", "marcosa-director.js", "marcosa-social-first.css", "social-journal.js", "marcosa-journal.css", "social-transfer.js")
+PUBLIC_FILES = ("index.html", "portal-preview.html", "portal-preview.css", "portal-preview.js", "portal-corridor.webp", "ecosystem.html", "ecosystem.css", "ecosystem.js", "ecosystem-manifest.json", "network.css", "network.js", "immersive.css", "immersive.js", "stories.html", "stories.css", "stories.js", "creator.html", "creator.css", "creator.js", "creator-vault.js", "creator-backup.js", "creator-crypto.js", "creator-standalone.js", "creator-playtest.js", "film-network.html", "film-network.css", "film-network.js", "film-continuity.js", "source-hub.html", "source-hub.css", "source-hub.js", "cinema-pilot.html", "cinema-pilot.css", "cinema-pilot.js", "film-internet-v-humanity.html", "film-protocol-zero.html", "film-adverse-judge.html", "film-signal-worlds.html", "film-opspilot.html", "film-intentgraph.html", "social.html", "social-core.css", "social-core.js", "marcosa-brand.css", "marcosa-brand.js", "marcosa-mark.svg", "marcosa-cinematic.css", "marcosa-gateway.js", "marcosa-quiet.css", "marcosa-quiet.js", "marcosa-nocturne.css", "marcosa-director.css", "marcosa-director.js", "marcosa-social-first.css", "social-journal.js", "marcosa-journal.css", "social-transfer.js")
 MARKER = ".marcosa-preview-generated"
 
 
@@ -35,6 +35,9 @@ def build() -> dict:
         raise RuntimeError("Preview HTML references were not found")
     if any(anchor not in html for anchor in ('id="mn-dialog"', 'id="mn-film-form"', 'id="mi-world-canvas"', 'id="mi-benchmark"', 'href="./stories.html"', 'href="./creator.html"')):
         raise RuntimeError("Expected Network OS or R5 story entry points are missing")
+    portal = (SOURCE / "portal-preview.html").read_text(encoding="utf-8")
+    if any(anchor not in portal for anchor in ('href="./portal-preview.css"', 'src="./portal-preview.js"', 'src="./portal-corridor.webp"', 'href="./social.html"', 'data-portal-room="crypto"', 'data-portal-room="protocol"', 'data-portal-room="pay"')):
+        raise RuntimeError("Platform corridor route or one of its four portal controls is missing")
     stories = (SOURCE / 'stories.html').read_text(encoding='utf-8')
     if any(anchor not in stories for anchor in ('id="ms-stage"', 'id="ms-brief-form"', 'id="ms-choices"', 'src="./stories.js"', 'href="./stories.css"', 'src="./network.js"')):
         raise RuntimeError("R5 story pilot is missing an entry point or a functional control")
