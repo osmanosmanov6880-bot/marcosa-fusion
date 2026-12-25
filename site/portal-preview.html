@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b11">
+  <meta name="description" content="Выбери направление MARCOSA: социальная сеть, крипта, MNP Protocol или MARCOSA Pay.">
+  <title>MARCOSA — Выбери направление</title>
+  <link rel="stylesheet" href="./portal-preview.css">
+  <script src="./portal-preview.js" defer></script>
+</head>
+<body>
+  <main class="portal-shell">
+    <header class="portal-header">
+      <a class="portal-brand" href="./index.html" aria-label="MARCOSA, главная Network OS">
+        <span class="portal-brand-mark" aria-hidden="true">M</span>
+        <span class="portal-brand-name">MARCOSA<small>NETWORK OF WORLDS</small></span>
+      </a>
+      <div class="portal-header-right">
+        <span class="portal-preview-status"><i aria-hidden="true"></i> ОТКРЫТАЯ ВИТРИНА</span>
+        <a class="portal-back" href="./index.html">ГЛАВНАЯ <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <section class="portal-intro" aria-labelledby="portal-title">
+      <p class="portal-kicker">ОДИН ВХОД · ЧЕТЫРЕ НАПРАВЛЕНИЯ</p>
+      <h1 id="portal-title">Выбери, <em>куда идти.</em></h1>
+      <p>Люди, цифровые активы, защищённый протокол и оплата — каждое направление ведёт в своё пространство.</p>
+    </section>
+
+    <section class="portal-scene-section" aria-label="Пространства MARCOSA">
+      <div class="portal-scene" id="portal-scene">
+        <img class="portal-scene-image" src="./assets/marcosa-portal-corridor.webp" width="1400" height="788" alt="Кинематографичный коридор MARCOSA. Слева — люди в пространстве сети и хранилище крипты. Справа — защищённый проход MNP Protocol и касса MARCOSA Pay. Центральный коридор свободен." fetchpriority="high">
+        <a class="portal-hotspot portal-hotspot-network" href="./social.html" aria-label="Открыть Сообщество MARCOSA: люди, публикации и истории">
+          <span class="portal-hotspot-label">СЕТЬ <i>ОТКРЫТЬ ↗</i></span>
+        </a>
+        <button class="portal-hotspot portal-hotspot-crypto" type="button" data-portal-room="crypto" aria-label="Крипта MARCOSA. Адрес платформы не подключён в этой витрине.">
+          <span class="portal-hotspot-label">КРИПТА <i>ВЫБРАТЬ ↗</i></span>
+        </button>
+        <button class="portal-hotspot portal-hotspot-protocol" type="button" data-portal-room="protocol" aria-label="MNP Protocol: защищённые переходы и сделки. Адрес платформы не подключён в этой витрине.">
+          <span class="portal-hotspot-label">MNP PROTOCOL <i>ВЫБРАТЬ ↗</i></span>
+        </button>
+        <button class="portal-hotspot portal-hotspot-pay" type="button" data-portal-room="pay" aria-label="MARCOSA Pay: пространство оплаты. Адрес платформы не подключён в этой витрине.">
+          <span class="portal-hotspot-label">MARCOSA PAY <i>ВЫБРАТЬ ↗</i></span>
+        </button>
+        <div class="portal-scene-caption"><span>NETWORK OF WORLDS</span><span>ПЕРЕХОДЫ ПО ВЫБОРУ · БЕЗ АВТОМАТИЧЕСКОГО ПЕРЕХОДА</span></div>
+      </div>
+      <nav class="portal-mobile-nav" aria-label="Выбор направления">
+        <a href="./social.html"><span>01</span> Сеть <b aria-hidden="true">↗</b></a>
+        <button type="button" data-portal-room="crypto"><span>02</span> Крипта <b aria-hidden="true">↗</b></button>
+        <button type="button" data-portal-room="protocol"><span>03</span> MNP Protocol <b aria-hidden="true">↗</b></button>
+        <button type="button" data-portal-room="pay"><span>04</span> MARCOSA Pay <b aria-hidden="true">↗</b></button>
+      </nav>
+    </section>
+
+    <footer class="portal-footer">
+      <span>СЕТЬ — ЛЮДИ И ИСТОРИИ</span>
+      <span>КРИПТА — ЦИФРОВЫЕ АКТИВЫ</span>
+      <span>MNP — ЗАЩИЩЁННЫЙ ПРОТОКОЛ</span>
+      <span>PAY — ОПЛАТА</span>
+    </footer>
+  </main>
+
+  <dialog class="portal-dialog" id="portal-dialog" aria-labelledby="portal-dialog-title">
+    <form method="dialog"><button class="portal-dialog-close" aria-label="Закрыть">×</button></form>
+    <p class="portal-kicker" id="portal-dialog-kicker">MARCOSA / НАПРАВЛЕНИЕ</p>
+    <h2 id="portal-dialog-title"></h2>
+    <p id="portal-dialog-copy"></p>
+    <p class="portal-dialog-note">В публичной витрине пока не задан проверенный адрес этого сервиса. Сам портал не отправляет платёжные данные и не подключается к кошелькам.</p>
+    <button class="portal-dialog-action" type="button" data-dialog-close>ПОНЯТНО</button>
+  </dialog>
+</body>
+</html>
